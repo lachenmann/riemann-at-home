@@ -1,0 +1,126 @@
+{
+  "format": "rah/build/1",
+  "tool": "riemann-at-home 1.1.0",
+  "archive_sha256": "9631b4f020199e580ba86178cb56c6e9b09f690c2369a80dc4334aa93f49c7fc",
+  "toolchain": "leanprover/lean4:v4.33.1",
+  "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474",
+  "build_folder": "/opt/riemann-at-home/lean",
+  "build_id": "05227d5a348be4a2",
+  "machine": {
+    "os": "Linux 7.3.6-3-cachyos",
+    "arch": "x86_64",
+    "cpu": "AMD Ryzen 9 9950X3D 16-Core Processor",
+    "cores": 32
+  },
+  "started": "2026-11-26T04:20:57Z",
+  "recorded": "2026-11-27T13:16:53Z",
+  "busy_seconds": 62345,
+  "modules_compiled": 159277,
+  "bitmap_b64": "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",
+  "olean_digest": "8ac9855d55fa44e23f37c467e6d00a59432bf27ccb6a5ecf9c2f087a4263b00f",
+  "whole_proof": false,
+  "axioms": null,
+  "final": false,
+  "crashes": [
+    {
+      "module": "Development.AutomorphicArithmetic.AutomorphicVarieties.ModularityArgument.InductionEstimates.IwahoriBlocks.IwahoriCentralBorel.IndTens",
+      "code": 1,
+      "at": "2026-11-27T11:04:49Z"
+    },
+    {
+      "module": "Development.AutomorphicArithmetic.AutomorphicVarieties.ModularityArgument.InductionEstimates.IwahoriBlocks.IwahoriCentralBorel.IndSeed",
+      "code": 1,
+      "at": "2026-11-27T11:04:49Z"
+    },
+    {
+      "module": "Development.AutomorphicArithmetic.AutomorphicVarieties.ModularityArgument.InductionEstimates.IwahoriBlocks.IwahoriCentralBorel.SchurSm",
+      "code": 1,
+      "at": "2026-11-27T11:04:49Z"
+    },
+    {
+      "module": "Development.AutomorphicArithmetic.AutomorphicVarieties.ModularityArgument.InductionEstimates.SplitUnramifiedInduction.PolMix",
+      "code": 1,
+      "at": "2026-11-27T11:04:49Z"
+    },
+    {
+      "module": "Development.AbelianVarietyTheory.Proofs.FoundationProofs.GaloisCocycleIntegralAfterScaling",
+      "code": 1,
+      "at": "2026-11-27T11:04:49Z"
+    },
+    {
+      "module": "Development.AbelianVarietyTheory.Proofs.FoundationProofs.NotCongruentZeroIntCastMulPrimePowStatement",
+      "code": 1,
+      "at": "2026-11-27T11:04:49Z"
+    },
+    {
+      "module": "Development.AbelianVarietyTheory.Proofs.FoundationProofs.LocalCochainsGlueGlobal",
+      "code": 1,
+      "at": "2026-11-27T11:04:49Z"
+    },
+    {
+      "module": "Development.AbelianVarietyTheory.Proofs.FoundationProofs.CupProductDualTwistIsTwoCocycleUnramified",
+      "code": 1,
+      "at": "2026-11-27T11:04:49Z"
+    },
+    {
+      "module": "Development.AbelianVarietyTheory.Proofs.FoundationProofs.CupProductCoboundaryMod",
+      "code": 1,
+      "at": "2026-11-27T11:04:49Z"
+    },
+    {
+      "module": "Development.AutomorphicArithmetic.IntegralCasts.CapelliIdentities.NormLeOneOfMemCoef",
+      "code": 1,
+      "at": "2026-11-27T11:04:49Z"
+    },
+    {
+      "module": "Development.AutomorphicArithmetic.AutomorphicVarieties.ModularityArgument.InductionEstimates.UnipotentBlockMatrices.ClosedKernelMinors.ContLv",
+      "code": 1,
+      "at": "2026-11-27T11:04:49Z"
+    },
+    {
+      "module": "Development.AbelianVarietyTheory.Proofs.FoundationProofs.ResPlaneSmulEqZero",
+      "code": 1,
+      "at": "2026-11-27T11:04:49Z"
+    },
+    {
+      "module": "Development.AbelianVarietyTheory.Proofs.FoundationProofs.ExistsDivisibleChainPrimaryTorsionGroup",
+      "code": 1,
+      "at": "2026-11-27T11:04:49Z"
+    },
+    {
+      "module": "Development.AbelianVarietyTheory.Proofs.FoundationProofs.HeightCommutatorInvariance",
+      "code": 127,
+      "at": "2026-11-27T11:04:49Z"
+    },
+    {
+      "module": "Development.AbelianVarietyTheory.Proofs.GlobalInterpolation.CoboundaryOfDualCoboundaries",
+      "code": 1,
+      "at": "2026-11-27T11:04:49Z"
+    },
+    {
+      "module": "Development.AutomorphicArithmetic.AutomorphicVarieties.ModularityArgument.InductionEstimates.IntegralCompression.ContinuousEntryCharacters.CoefEx",
+      "code": 1,
+      "at": "2026-11-27T11:04:49Z"
+    },
+    {
+      "module": "Development.AutomorphicArithmetic.AutomorphicVarieties.ModularityArgument.InductionEstimates.IntegralCompression.ContinuousEntryCharacters.MinSwap",
+      "code": 1,
+      "at": "2026-11-27T11:04:49Z"
+    },
+    {
+      "module": "Development.AbelianVarietyTheory.Proofs.FoundationProofs.ExistsPrimePowMulDeepCongruenceLevel",
+      "code": 1,
+      "at": "2026-11-27T11:04:49Z"
+    },
+    {
+      "module": "Development.AbelianVarietyTheory.Proofs.FoundationProofs.LipschitzPadicHomOfContractionPerLevel",
+      "code": 1,
+      "at": "2026-11-27T11:04:49Z"
+    },
+    {
+      "module": "Development.AutomorphicArithmetic.AutomorphicVarieties.ModularityArgument.InductionEstimates.IntegralCompression.ContinuousEntryCharacters.CoLaws",
+      "code": 1,
+      "at": "2026-11-27T11:04:49Z"
+    }
+  ]
+}
